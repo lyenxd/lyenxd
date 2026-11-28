@@ -15,7 +15,6 @@ always working on something new_
 <h3 align="center">Tech Stack</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows-1e1e2e?style=for-the-badge&logo=windows11&logoColor=cba6f7" alt="Windows" />
   <img src="https://img.shields.io/badge/Linux-1e1e2e?style=for-the-badge&logo=linux&logoColor=cba6f7" alt="Linux" />
   <img src="https://img.shields.io/badge/Python-1e1e2e?style=for-the-badge&logo=python&logoColor=cba6f7" alt="Python" />
   <img src="https://img.shields.io/badge/C++-1e1e2e?style=for-the-badge&logo=cplusplus&logoColor=cba6f7" alt="C++" />
