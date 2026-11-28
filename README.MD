@@ -20,7 +20,8 @@ always working on something new_
 ```
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lyenxd&show_icons=true&hide_border=true&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4&icon_color=cba6f7" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lyenxd&show_icons=true&hide_border=true&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4&icon_color=cba6f7" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lyenxd&layout=compact&hide_border=true&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4" alt="Top languages" />
 </p>
 
 <p align="center">
